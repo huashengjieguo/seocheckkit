@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO检查工具包 - 专业SEO工具与资源</title>
+    <meta name="description" content="专业SEO工具、检查清单和专家文章，帮助优化您的网站并提升搜索引擎排名。免费域名分析、URL检查和综合SEO优化工具。">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem 0;
+        }
+
+        .container {
+            max-width: 70%;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+
+        .logo {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+
+        .main-button {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .main-button:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .content {
+            padding: 3rem 2rem;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            margin: 0.5rem auto;
+            border-radius: 2px;
+        }
+
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .nav-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+        }
+
+        .nav-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-color: #4f46e5;
+        }
+
+        .nav-card h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+
+        .nav-card p {
+            color: #6b7280;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .nav-link {
+            display: inline-flex;
+            align-items: center;
+            color: #4f46e5;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 0;
+            transition: all 0.2s ease;
+            border-radius: 6px;
+        }
+
+        .nav-link:hover {
+            color: #7c3aed;
+            background: rgba(79, 70, 229, 0.1);
+            padding-left: 0.5rem;
+        }
+
+        .nav-link::before {
+            content: '→';
+            margin-right: 0.5rem;
+            transition: transform 0.2s ease;
+        }
+
+        .nav-link:hover::before {
+            transform: translateX(2px);
+        }
+
+        .stats {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .stat-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-number {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #4f46e5;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin-top: 0.25rem;
+        }
+
+        .footer {
+            background: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .footer p {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                max-width: 95%;
+                margin: 1rem auto;
+            }
+            
+            .header {
+                padding: 2rem 1rem;
+            }
+            
+            .logo {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 2rem 1rem;
+            }
+            
+            .nav-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">SEO检查工具包</h1>
+            <p class="tagline">专业SEO工具与资源</p>
+            <a href="https://seocheckkit.com/zh" class="main-button">访问主站</a>
+        </header>
+
+        <main class="content">
+            <div class="stats">
+                <h2 style="color: #1f2937; margin-bottom: 1rem;">SEO专业人士信赖之选</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">50,000+</div>
+                        <div class="stat-label">活跃用户</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">1,200,000+</div>
+                        <div class="stat-label">网站检查</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">用户满意度</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">150+</div>
+                        <div class="stat-label">国家地区</div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="section">
+                <h2 class="section-title">SEO工具</h2>
+                <div class="nav-grid">
+                    <div class="nav-card">
+                        <h3>🔍 域名分析工具</h3>
+                        <p>全面的域名分析工具，包括年龄、价格、流量和安全检查。</p>
+                        <div class="nav-links">
+                            <a href="/zh/seo-tools/domain-age-checker" class="nav-link">域名年龄查询工具</a>
+                            <a href="/zh/seo-tools/domain-price-checker" class="nav-link">域名价格查询</a>
+                            <a href="/zh/seo-tools/domain-traffic-checker" class="nav-link">域名流量查询工具</a>
+                            <a href="/zh/seo-tools/domain-traffic-checker-by-suffix" class="nav-link">域名后缀流量查询</a>
+                        </div>
+                    </div>
+
+                    <div class="nav-card">
+                        <h3>🌐 网站分析工具</h3>
+                        <p>先进的网站结构、URL和网站地图分析工具。</p>
+                        <div class="nav-links">
+                            <a href="/zh/seo-tools/url-checker" class="nav-link">URL检查器</a>
+                            <a href="/zh/seo-tools/sitemap-checker" class="nav-link">Sitemap检查器</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">SEO资源</h2>
+                <div class="nav-grid">
+                    <div class="nav-card">
+                        <h3>📋 SEO检查清单</h3>
+                        <p>全面、可定制的SEO检查清单，帮助您系统性地优化网站。</p>
+                        <div class="nav-links">
+                            <a href="/zh/seo-checklist" class="nav-link">专业SEO检查清单</a>
+                        </div>
+                    </div>
+
+                    <div class="nav-card">
+                        <h3>📚 SEO博客</h3>
+                        <p>专家SEO文章和指南，帮助您掌握最新的策略和技巧。</p>
+                        <div class="nav-links">
+                            <a href="/zh/seo-blog" class="nav-link">SEO博客首页</a>
+                            <a href="/zh/seo-blog/domain-blacklist-check" class="nav-link">域名黑名单检查</a>
+                            <a href="/zh/seo-blog/google-security-checkup" class="nav-link">谷歌安全检查指南</a>
+                            <a href="/zh/seo-blog/how-to-choose-a-domain-name-for-seo" class="nav-link">SEO域名选择指南</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 SEO检查工具包. 版权所有. | 专业SEO工具和资源.</p>
+        </footer>
+    </div>
+</body>
+</html>

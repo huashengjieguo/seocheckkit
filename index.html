@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO Check Kit - Professional SEO Tools & Resources</title>
+    <meta name="description" content="Professional SEO tools, checklists, and expert articles to optimize your website and improve search engine rankings. Free tools for domain analysis, URL checking, and comprehensive SEO optimization.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem 0;
+        }
+
+        .container {
+            max-width: 70%;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+
+        .logo {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+
+        .main-button {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .main-button:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .content {
+            padding: 3rem 2rem;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            margin: 0.5rem auto;
+            border-radius: 2px;
+        }
+
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .nav-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+        }
+
+        .nav-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-color: #4f46e5;
+        }
+
+        .nav-card h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+
+        .nav-card p {
+            color: #6b7280;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .nav-link {
+            display: inline-flex;
+            align-items: center;
+            color: #4f46e5;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 0;
+            transition: all 0.2s ease;
+            border-radius: 6px;
+        }
+
+        .nav-link:hover {
+            color: #7c3aed;
+            background: rgba(79, 70, 229, 0.1);
+            padding-left: 0.5rem;
+        }
+
+        .nav-link::before {
+            content: '→';
+            margin-right: 0.5rem;
+            transition: transform 0.2s ease;
+        }
+
+        .nav-link:hover::before {
+            transform: translateX(2px);
+        }
+
+        .stats {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .stat-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-number {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #4f46e5;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin-top: 0.25rem;
+        }
+
+        .footer {
+            background: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .footer p {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                max-width: 95%;
+                margin: 1rem auto;
+            }
+            
+            .header {
+                padding: 2rem 1rem;
+            }
+            
+            .logo {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 2rem 1rem;
+            }
+            
+            .nav-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">SEO Check Kit</h1>
+            <p class="tagline">Professional SEO Tools & Resources</p>
+            <a href="https://seocheckkit.com/" class="main-button">Visit Main Site</a>
+        </header>
+
+        <main class="content">
+            <div class="stats">
+                <h2 style="color: #1f2937; margin-bottom: 1rem;">Trusted by SEO Professionals</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">50,000+</div>
+                        <div class="stat-label">Active Users</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">1,200,000+</div>
+                        <div class="stat-label">Website Checks</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">User Satisfaction</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">150+</div>
+                        <div class="stat-label">Countries</div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="section">
+                <h2 class="section-title">SEO Tools</h2>
+                <div class="nav-grid">
+                    <div class="nav-card">
+                        <h3>🔍 Domain Analysis Tools</h3>
+                        <p>Comprehensive domain analysis tools for age, price, traffic, and security checks.</p>
+                        <div class="nav-links">
+                            <a href="/en/seo-tools/domain-age-checker" class="nav-link">Domain Age Checker</a>
+                            <a href="/en/seo-tools/domain-price-checker" class="nav-link">Domain Price Checker</a>
+                            <a href="/en/seo-tools/domain-traffic-checker" class="nav-link">Domain Traffic Checker</a>
+                            <a href="/en/seo-tools/domain-traffic-checker-by-suffix" class="nav-link">Domain Traffic by Suffix</a>
+                        </div>
+                    </div>
+
+                    <div class="nav-card">
+                        <h3>🌐 Website Analysis Tools</h3>
+                        <p>Advanced tools for analyzing website structure, URLs, and sitemaps.</p>
+                        <div class="nav-links">
+                            <a href="/en/seo-tools/url-checker" class="nav-link">URL Checker</a>
+                            <a href="/en/seo-tools/sitemap-checker" class="nav-link">Sitemap Checker</a>
+                            <a href="/en/seo-tools/http-status-checker" class="nav-link">HTTP Status Checker</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">SEO Resources</h2>
+                <div class="nav-grid">
+                    <div class="nav-card">
+                        <h3>📋 SEO Checklist</h3>
+                        <p>Comprehensive, customizable SEO checklist to systematically optimize your website.</p>
+                        <div class="nav-links">
+                            <a href="/en/seo-checklist" class="nav-link">Professional SEO Checklist</a>
+                        </div>
+                    </div>
+
+                    <div class="nav-card">
+                        <h3>📚 SEO Blog</h3>
+                        <p>Expert SEO articles and guides to help you master the latest strategies and techniques.</p>
+                        <div class="nav-links">
+                            <a href="/en/seo-blog" class="nav-link">SEO Blog Home</a>
+                            <a href="/en/seo-blog/domain-blacklist-check" class="nav-link">Domain Blacklist Check</a>
+                            <a href="/en/seo-blog/google-security-checkup" class="nav-link">Google Security Checkup</a>
+                            <a href="/en/seo-blog/how-to-choose-a-domain-name-for-seo" class="nav-link">Choosing SEO-Friendly Domains</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 SEO Check Kit. All rights reserved. | Professional SEO tools and resources.</p>
+        </footer>
+    </div>
+</body>
+</html>
