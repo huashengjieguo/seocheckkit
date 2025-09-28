@@ -19,6 +19,14 @@
 - [Sitemap检查器](https://seocheckkit.com/zh/seo-tools/sitemap-checker): 全面的网站地图分析工具，验证XML网站地图、检查URL可访问性，确保正确的SEO结构以提升搜索引擎索引效果。
 - [URL检查器](https://seocheckkit.com/zh/seo-tools/url-checker): 高级URL分析工具，检查HTTP状态码、重定向，并从URL路径中提取关键词，评估SEO友好性和语义结构。
 - [专业SEO工具大全](https://seocheckkit.com/zh/seo-tools): 提供免费的批量域名查询和SEO工具，助力网站优化和搜索排名提升。
+- [标题检查器](https://seocheckkit.com/zh/seo-tools/title-checker): 专业的标题分析工具，检查页面标题的SEO优化问题，包括长度验证、重复检测和缺失标题识别，帮助提升搜索排名。
+- [描述检查器](https://seocheckkit.com/zh/seo-tools/description-checker): 批量检查最多100个URL的Meta Description，识别缺失/重复/过长，并提供可执行的SEO优化建议以提升点击率。
+- [Canonical检查器](https://seocheckkit.com/zh/seo-tools/canonical-checker): 免费canonical URL检查工具，验证您网站上的canonical tag。同时检查多个URL，确保正确的canonical实施以提升SEO效果。
+- [H1标签检查器](https://seocheckkit.com/zh/seo-tools/h1-tag-checker): 免费的HTML标题分析工具，检查H1标签的存在、数量、内容和SEO优化。支持单页分析或批量检查最多100个URL，提供全面的标题结构分析。
+- [Favicon检测器](https://seocheckkit.com/zh/seo-tools/favicon-checker): 免费在线favicon检测工具，检查和验证您网站上的favicon链接。同时分析多个URL，检测favicon格式，确保正确实施以提升SEO和用户体验。
+- [Hreflang检测器](https://seocheckkit.com/zh/seo-tools/hreflang-checker): 免费在线hreflang检测工具，验证您网站上的hreflang标签。同时检查多个URL，检测hreflang实施问题，确保正确的国际SEO设置以提升全球搜索排名。
+- [Dofollow & Nofollow 检查器](https://seocheckkit.com/zh/seo-tools/dofollow-checker): 免费的dofollow检查器工具，用于分析您网站上的链接属性。检查dofollow和nofollow链接，识别SEO问题，并优化您的链接配置文件以获得更好的排名。
+
 
 ## SEO Blog
 
